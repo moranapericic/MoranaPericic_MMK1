@@ -1,0 +1,19 @@
+.title {
+    color: #fb0088;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    margin-top: 20px;
+}
+body{
+    font-family: "Raleway";
+    font-optical-sizing: auto;
+    background-color: #fbd7ec;
+
+}
+p{
+    font-weight: 350;
+    font-style: normal;
+    text-align: center;
+    margin-top: 40px;
+}
